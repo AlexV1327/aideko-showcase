@@ -3,8 +3,7 @@
 <p align="center">
   <img src="images/aideko_logo_horizontal_color.png" alt="Aideko" width="260" />
 </p>
-
-Public product showcase for recruiters.  
+ 
 The production codebase is private, but this repository presents the product vision, user experience, technical scope, and my role in building it.
 
 ## What Aideko is
