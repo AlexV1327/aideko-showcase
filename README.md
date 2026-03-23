@@ -95,7 +95,3 @@ The full source code remains private, but I wanted to share:
 - the design direction
 - the user experience
 - the technical scope of the work
-
-## Contact
-
-If you would like to discuss the project or my work, you can reach me via GitHub or through the Aideko website.
